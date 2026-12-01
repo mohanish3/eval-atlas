@@ -4,6 +4,8 @@ Run multiple-choice and open-ended eval sets against LLM prompts from a browser 
 
 Upload a JSON or JSONL eval set, pick a provider, run it, and see pass/fail per question plus category-level accuracy.
 
+For agent trajectories, multiple trials, and environment outcome grading, use the [agent eval harness and quickstart](docs/agent-evals.md). The repo's [authoring skill](.agents/skills/author-agent-evals/SKILL.md) helps create or port suites into a separate private checkout.
+
 ## Example eval item
 
 ```json

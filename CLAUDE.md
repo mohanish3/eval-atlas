@@ -64,3 +64,7 @@ cd frontend && npm run dev
 
 - Backend can read `DATABASE_URL`, granular `DATABASE_*` fields, or `SUPABASE_*` fields to build Postgres connection config.
 - Optional `DATABASE_READ_URL` may serve read-only eval queries while writes still use primary DB.
+
+## Agent evaluations
+
+Run `npm run evals -- --help` for the local harness. See the [suite format](docs/agent-evals.md) and [authoring skill](.agents/skills/author-agent-evals/SKILL.md). Store private suites and transcripts in a separate private checkout.

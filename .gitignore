@@ -37,3 +37,7 @@ Thumbs.db
 .claude/
 .cursor/
 .gemini/
+
+# Private definitions and evaluation output live outside this checkout.
+/private-evals/
+/eval-runs/

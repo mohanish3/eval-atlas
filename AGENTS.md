@@ -39,6 +39,8 @@ Important files:
 
 ## Commands
 
+Use `npm run evals -- --help` for the local agent-eval harness. Start with the [suite format](docs/agent-evals.md) and the [authoring skill](.agents/skills/author-agent-evals/SKILL.md). Store private suites and transcripts in a separate private checkout.
+
 Repo root:
 
 ```bash

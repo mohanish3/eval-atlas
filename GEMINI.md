@@ -58,3 +58,7 @@ cd frontend && npm test
 
 - Backend accepts `DATABASE_URL`, granular `DATABASE_*` fields, or `SUPABASE_*` fields for Postgres config.
 - Optional `DATABASE_READ_URL` is used for read-only eval queries; primary writes still use main DB config.
+
+## Agent evaluations
+
+Run `npm run evals -- --help` for the local harness. See the [suite format](docs/agent-evals.md) and [authoring skill](.agents/skills/author-agent-evals/SKILL.md). Store private suites and transcripts in a separate private checkout.

@@ -5,6 +5,8 @@
     "build": "npm --prefix backend run build && npm --prefix frontend run build",
     "lint": "npm --prefix backend run lint && npm --prefix frontend run lint",
     "migrate": "npm --prefix backend run migrate",
-    "test": "npm --prefix backend test"
+    "test": "npm --prefix backend test && npm run test:evals",
+    "evals": "node agent-evals/cli.mjs",
+    "test:evals": "node --test agent-evals/*.test.mjs"
   }
 }
