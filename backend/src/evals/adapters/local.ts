@@ -27,6 +27,12 @@ export const localAdapter: ModelAdapter = async (modelId, req) => {
       }),
       signal: controller.signal,
     });
+
+    if (!response.ok) {
+      const text = await response.text().catch(() => '');
+      throw new Error(`Local agent HTTP ${response.status}: ${text}`);
+    }
+
     body = await response.json();
   } finally {
     clearTimeout(timeoutId);
